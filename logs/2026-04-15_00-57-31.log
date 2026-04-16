@@ -1,0 +1,3 @@
+[2026-04-15 00:57:32,003] root - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0}
+[2026-04-15 00:57:32,872] root - ERROR - Order failed: APIError(code=-4024): Limit price can't be lower than 70258.13.
+[2026-04-15 00:57:32,873] root - ERROR - Error occurred: APIError(code=-4024): Limit price can't be lower than 70258.13.

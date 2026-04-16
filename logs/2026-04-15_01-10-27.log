@@ -1,0 +1,3 @@
+[2026-04-15 01:10:27,336] root - INFO - Validating inputs: symbol=BTCUSDT, side=SELL, type=STOP_LIMIT, qty=0.001, price=71000.0, stop_price=72000.0
+[2026-04-15 01:10:27,336] root - INFO - Input validation successful
+[2026-04-15 01:10:27,354] root - ERROR - Error occurred: HTTPSConnectionPool(host='testnet.binance.vision', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='testnet.binance.vision', port=443): Failed to resolve 'testnet.binance.vision' ([Errno 11001] getaddrinfo failed)"))

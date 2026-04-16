@@ -1,0 +1,5 @@
+[2026-04-15 01:06:12,268] root - INFO - Validating inputs: symbol=BTCUSDT, side=BUY, type=STOP_LIMIT, qty=0.001, price=71000.0, stop_price=72000.0
+[2026-04-15 01:06:12,269] root - INFO - Input validation successful
+[2026-04-15 01:06:13,210] root - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LIMIT', 'quantity': 0.001, 'price': 71000.0, 'stop_price': 72000.0}
+[2026-04-15 01:06:14,123] root - ERROR - Order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+[2026-04-15 01:06:14,124] root - ERROR - Error occurred: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
